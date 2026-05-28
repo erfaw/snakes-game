@@ -44,3 +44,7 @@ Use your keyboard to control the snake:
 
 6. ENJOY!
 
+## 🛠️ Key Features
+- **OOP Structure:** Clean separation between Snake, Food, and Scoreboard classes.
+- **Dynamic Scoring:** Increases as you consume food.
+- **Collision Detection:** Logic for wall and self-collision.
